@@ -1,0 +1,12 @@
+# Environment and passwords
+.env
+
+# Python virtual environments
+venv/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# macOS files
+.DS_Store
