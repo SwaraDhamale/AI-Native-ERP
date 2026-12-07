@@ -10,3 +10,19 @@ __pycache__/
 
 # macOS files
 .DS_Store
+
+# Large datasets (exceed GitHub 100 MB limit)
+data/raw/*.csv
+data/processed/*.csv
+D:\BE project\Predictive_Business_Intelligence\data\processed\combined_anomaly_report.csv
+D:\BE project\Predictive_Business_Intelligence\data\raw\sales_train_evaluation.csv
+D:\BE project\Predictive_Business_Intelligence\data\raw\sales_train_validation.csv 
+D:\BE project\Predictive_Business_Intelligence\data\raw\sell_prices.csv 
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+.ipynb_checkpoints/
