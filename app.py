@@ -332,8 +332,8 @@ def render_demand_forecasting(df: pd.DataFrame, daily_demand_df: pd.DataFrame) -
     top_products = get_top_forecastable_products(df, top_n=20)
 
     product_options = {
-        str(code): code
-        for code in top_products
+        str(row["StockCode"]): str(row["StockCode"])
+        for _, row in top_products.iterrows()
     }
 
     selected_label = st.selectbox(
